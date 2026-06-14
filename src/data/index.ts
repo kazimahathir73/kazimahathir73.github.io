@@ -130,6 +130,30 @@ export const skills = [
 
 export const news = [
     {
+        date: "May 2026",
+        title: "Talksign launches AI-powered Palm 1.0 and Echo 1.0",
+        body: "Talksign is a bidirectional translation infrastructure that converts speech to sign language in real time across smart glasses, mobile devices, desktops, and third-party apps.",
+        tag: "Company Milestone",
+        image: "/images/news5.webp",
+        link: "https://www.talksign.co/blog/palm-and-echo",
+    },
+    {
+        date: "May 20, 2026",
+        title: "Nigerian AI startup Talksign launches real-time sign language translation models",
+        body: "Talksign has launched AI-powered models that enables real-time translation between American Sign Language (ASL) and text or speech.",
+        tag: "Press",
+        image: "/images/news3.png",
+        link: "https://techcabal.com/2026/05/20/talksign-launches-ai-powered-palm-1-0-and-echo-1-0/",
+    },
+    {
+        date: "May 2026",
+        title: "Talksign launches AI models for real-time sign language translation",
+        body: "Talksign launches new AI models designed for real-time sign language translation, further breaking down barriers in communication.",
+        tag: "Press",
+        image: "/images/news1.png",
+        link: "https://www.startupresearcher.com/news/talksign-launches-ai-models-for-real-time-sign-language-translation",
+    },
+    {
         date: "Feb 16, 2026",
         title: "Talksign launches sign language model converting ASL to speech",
         body: "Talksign-1 foundation model converts ASL to speech/text in under 100ms. It supports 250 signs and works bidirectionally, aiming to bridge the communication gap.",
@@ -144,29 +168,5 @@ export const news = [
         tag: "Press",
         image: "/images/news1.png",
         link: "https://thecondia.com/a-nigerian-is-racing-google-to-build-ai-for-deaf-communication/",
-    },
-    {
-        date: "Feb 17, 2026",
-        title: "Talksign Launches AI Model Translating ASL to Speech in Under 100ms",
-        body: "A bidirectional AI system that recognizes 250 ASL signs and translates them in under 100ms. The model also converts speech back into sign language video.",
-        tag: "Press",
-        image: "/images/news3.png",
-        link: "https://techafricanews.com/2026/02/17/talksign-launches-ai-model-translating-asl-to-speech-in-under-100ms/",
-    },
-    {
-        date: "Feb 2026",
-        title: "TalkSign Launches AI Model Translating ASL to Speech in 100ms",
-        body: "TalkSign has launched an AI model that translates ASL into speech and text in under 100ms, providing a real-time communication bridge.",
-        tag: "Press",
-        image: "/images/news5.webp",
-        link: "https://refinedng.com/talksign-launches-ai-model-translating-asl-to-speech-in-100ms/",
-    },
-    {
-        date: "Feb 2026",
-        title: "Talksign launches AI model for real-time sign language translation",
-        body: "Talksign-1 foundation model enables real-time sign language translation within web browsers with sub-100ms latency and bidirectional capabilities.",
-        tag: "Company Milestone",
-        image: "/images/news5.webp",
-        link: "https://www.startupresearcher.com/news/talksign-launches-ai-model-for-real-time-sign-language-translation",
     },
 ];
