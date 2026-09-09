@@ -52,10 +52,10 @@ export default function Footer() {
                         <div>
                             <p className="font-bangers text-2xl tracking-widest text-black mb-4">VENTURES</p>
                             <div className="space-y-3">
-                                <a href="https://www.zynotech.io/" target="_blank" rel="noopener noreferrer"
+                                {/* <a href="https://www.zynotech.io/" target="_blank" rel="noopener noreferrer"
                                     className="flex items-center gap-2 text-black font-bold uppercase tracking-wider hover:text-[#b8ff00] group transition-colors">
                                     <span className="group-hover:bg-black group-hover:text-[#b8ff00] px-2 py-1 transition-all">Zynotech Intelligence</span> <ExternalLink size={14} className="text-black group-hover:text-[#b8ff00]" />
-                                </a>
+                                </a> */}
                                 <a href="https://www.talksign.co/" target="_blank" rel="noopener noreferrer"
                                     className="flex items-center gap-2 text-black font-bold uppercase tracking-wider hover:text-[#00e5ff] group transition-colors">
                                     <span className="group-hover:bg-black group-hover:text-[#00e5ff] px-2 py-1 transition-all">TalkSign</span> <ExternalLink size={14} className="text-black group-hover:text-[#00e5ff]" />

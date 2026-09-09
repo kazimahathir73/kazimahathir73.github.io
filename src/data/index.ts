@@ -14,9 +14,10 @@ export const person = {
 };
 
 export const ventures = [
+    /*
     {
         name: "ZynoTech Intelligence",
-        role: "CEO & Founder",
+        role: "Founder",
         since: "February 2026",
         type: "Full-time",
         location: "Dhaka, Bangladesh",
@@ -27,6 +28,7 @@ export const ventures = [
         tags: ["Automation", "AI Systems", "Defense Tech", "Industrial AI"],
         accent: "#7000ff",
     },
+    */
     {
         name: "TalkSign",
         role: "CTO & Co-Founder",
@@ -77,14 +79,16 @@ export const research = [
 ];
 
 export const experience = [
+    /*
     {
         company: "Zynotech Intelligence",
-        role: "CEO & Founder",
+        role: "Founder",
         period: "Feb 2026 – Present",
         location: "Dhaka, Bangladesh",
         logo: "/images/zynotech.jpeg",
         type: "Founder",
     },
+    */
     {
         company: "TalkSign",
         role: "CTO & Co-Founder",

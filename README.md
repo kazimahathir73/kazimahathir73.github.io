@@ -48,7 +48,7 @@ This project was architected for maximum visual impact and technical SEO perform
 
 ## 👨‍💻 Developer
 **Kazi Mahathir**  
-*CTO & Co-founder of TalkSign* | *CEO of ZynoTech Intelligence*  
+*CTO & Co-founder of TalkSign* <!-- | *CEO of ZynoTech Intelligence* | *Founder of ZynoTech Intelligence* -->  
 
 ---
 *Built with precision, art, and AI.*

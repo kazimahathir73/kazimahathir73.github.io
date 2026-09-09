@@ -36,7 +36,7 @@ export default function Hero() {
 
                         {/* Description */}
                         <p className="text-white text-base sm:text-lg lg:text-lg leading-relaxed max-w-lg font-medium hand-marker break-words">
-                            // CEO of <span className="text-[#00e5ff] font-black underline decoration-4 underline-offset-4">ZynoTech Intelligence</span> & CTO of <span className="text-[#00e5ff] font-black underline decoration-4 underline-offset-4">TalkSign</span>. Building AI-driven futures from Dhaka to the world.
+                            // CTO of <span className="text-[#00e5ff] font-black underline decoration-4 underline-offset-4">TalkSign</span>{/* & Founder of <span className="text-[#00e5ff] font-black underline decoration-4 underline-offset-4">ZynoTech Intelligence</span>*/}. Building AI-driven futures from Dhaka to the world.
                         </p>
 
                         {/* CTAs */}
