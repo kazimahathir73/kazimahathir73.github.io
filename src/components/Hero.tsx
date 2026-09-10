@@ -41,14 +41,12 @@ export default function Hero() {
 
                         {/* CTAs */}
                         <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 pt-2 sm:pt-4">
-                            <a
-                                href="https://www.crunchbase.com/person/kazi-mahathir-rahman"
-                                target="_blank"
-                                rel="noopener noreferrer"
+                            <button
+                                onClick={() => scrollTo('#ventures')}
                                 className="btn-comic-action bg-[#b8ff00] text-black hover:bg-white flex items-center justify-center gap-3 text-xl"
                             >
-                                CRUNCHBASE PROFILE <ArrowRight className="w-6 h-6 border-2 border-transparent rounded-full" />
-                            </a>
+                                EXPLORE VENTURES <ArrowRight className="w-6 h-6 border-2 border-transparent rounded-full" />
+                            </button>
                             <button
                                 onClick={() => scrollTo('#contact')}
                                 className="btn-comic-action bg-white text-black hover:bg-[#ff0066] hover:text-white flex items-center justify-center text-xl"

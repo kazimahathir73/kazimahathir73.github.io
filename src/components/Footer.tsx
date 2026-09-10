@@ -1,5 +1,20 @@
 import { person } from '../data';
-import { Github, Mail, ExternalLink, Linkedin, Facebook, BookOpen, GraduationCap } from 'lucide-react';
+import { Github, Mail, ExternalLink, Linkedin, BookOpen, GraduationCap } from 'lucide-react';
+
+function CrunchbaseIcon({ size = 20, className = "" }: { size?: number; className?: string }) {
+    return (
+        <svg
+            width={size}
+            height={size}
+            viewBox="0 0 32 32"
+            fill="currentColor"
+            className={className}
+        >
+            <path d="M9.808 19.080c0.321 0.15 0.697 0.237 1.093 0.237 1.060 0 1.974-0.625 2.393-1.527l0.007-0.016h2.074c-0.509 2.035-2.321 3.518-4.48 3.518-2.547 0-4.611-2.064-4.611-4.611s2.065-4.611 4.611-4.611c2.159 0 3.971 1.483 4.473 3.486l0.007 0.032h-2.074c-0.426-0.918-1.34-1.543-2.399-1.543-1.456 0-2.637 1.181-2.637 2.637 0 1.060 0.625 1.974 1.527 2.393l0.016 0.007z" />
+            <path fillRule="evenodd" clipRule="evenodd" d="M23.985 20.136c-0.376 0.325-0.815 0.592-1.294 0.777l-0.030 0.010c-0.494 0.197-1.066 0.312-1.664 0.312-0.96 0-1.851-0.294-2.588-0.797l0.016 0.010v0.475h-1.887v-13.209h1.874v5.136c0.634-0.434 1.403-0.719 2.233-0.786l0.017-0.001h0.337c0.002 0 0.005 0 0.007 0 2.533 0 4.586 2.053 4.586 4.586 0 1.393-0.621 2.64-1.601 3.481l-0.006 0.005zM23.707 16.68c0 0.017 0.001 0.037 0.001 0.057 0 1.452-1.177 2.629-2.629 2.629s-2.629-1.177-2.629-2.629c0-1.452 1.177-2.629 2.629-2.629 0.477 0 0.925 0.127 1.311 0.35l-0.013-0.007c0.784 0.451 1.309 1.277 1.331 2.226l0 0.003z" />
+        </svg>
+    );
+}
 
 const scrollTo = (href: string) => {
     const el = document.querySelector(href);
@@ -79,9 +94,9 @@ export default function Footer() {
                                     className="w-10 h-10 bg-black flex items-center justify-center transform hover:scale-110 hover:rotate-6 transition-all group">
                                     <GraduationCap size={20} className="text-[#b8ff00] group-hover:text-[#00e5ff]" />
                                 </a>
-                                <a href={person.facebook} target="_blank" rel="noopener noreferrer"
+                                <a href={person.crunchbase} target="_blank" rel="noopener noreferrer" title="Crunchbase Profile"
                                     className="w-10 h-10 bg-black flex items-center justify-center transform hover:scale-110 hover:-rotate-6 transition-all group">
-                                    <Facebook size={20} className="text-[#b8ff00] group-hover:text-[#ff0066]" />
+                                    <CrunchbaseIcon size={20} className="text-[#b8ff00] group-hover:text-[#ff0066]" />
                                 </a>
                                 <a href={`mailto:${person.email}`}
                                     className="w-10 h-10 bg-black flex items-center justify-center transform hover:scale-110 hover:rotate-6 transition-all group">
