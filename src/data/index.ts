@@ -1,7 +1,7 @@
 export const person = {
     name: "Kazi Mahathir Rahman",
     title: "Entrepreneur · AI Researcher · Tech Founder",
-    tagline: "Building the future from Dhaka to the world.",
+    tagline: "Building intelligent systems & AI-driven futures from Dhaka to the world.",
     email: "mahathirmahim73@gmail.com",
     github: "https://github.com/kazimahathir73",
     photo: "https://kazimahathir73.github.io/assets/me_real.png",
