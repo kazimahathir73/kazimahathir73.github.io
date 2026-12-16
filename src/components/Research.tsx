@@ -1,4 +1,4 @@
-import { FileText, ArrowRight, BookOpen } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import { research } from '../data';
 
 export default function Research() {
@@ -42,7 +42,7 @@ export default function Research() {
                                     </p>
                                 </div>
 
-                                <div className="mt-6 pt-5 border-t-4 border-black/5 flex flex-col xl:flex-row items-start xl:items-center justify-between gap-4">
+                                <div className="mt-6 pt-5 border-t-4 border-black/5 flex flex-col items-stretch gap-4">
                                     <div className="flex flex-wrap gap-2">
                                         {paper.tags.slice(0, 2).map(tag => (
                                             <span key={tag} className="text-[10px] font-black tracking-widest px-2 py-1 bg-black text-white">
@@ -50,13 +50,13 @@ export default function Research() {
                                             </span>
                                         ))}
                                     </div>
-                                    <div className="flex flex-col xl:flex-row gap-2 w-full xl:w-auto">
+                                    <div className="flex flex-row gap-3 w-full">
                                     {"code" in paper && paper.code && (
                                         <a
                                             href={paper.code}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="btn-comic-action text-sm py-2 px-4 bg-white hover:bg-black hover:text-white transition-colors w-full xl:w-auto text-center"
+                                            className="btn-comic-action text-sm py-2 px-4 bg-white hover:bg-black hover:text-white transition-colors flex-1 text-center"
                                         >
                                             CODE
                                         </a>
@@ -65,7 +65,7 @@ export default function Research() {
                                         href={paper.link}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="btn-comic-action text-sm py-2 px-4 bg-[#ff0066] hover:bg-black hover:text-[#ff0066] transition-colors w-full xl:w-auto text-center"
+                                        className="btn-comic-action text-sm py-2 px-4 bg-[#ff0066] hover:bg-black hover:text-[#ff0066] transition-colors flex-1 text-center whitespace-nowrap"
                                     >
                                         READ PAPER
                                     </a>

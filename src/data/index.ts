@@ -50,7 +50,7 @@ export const research = [
         title: "Certified QEC Decoders",
         subtitle: "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
         summary: "Exhaustively enumerates all one- and two-fault sets in a surface code's detector error model and shows that GNN and NVIDIA pre-decoders fail on specific fault pairs at d=5 and d=7. Certified training, adversarial training with exact enumeration as the inner maximisation, removes all pair failures across seeds.",
-        tags: ["Quantum Error Correction", "Graph Neural Networks", "Certified Training", "Quantum Computing"],
+        tags: ["Quantum Error Correction"],
         doi: "https://arxiv.org/abs/2612.11630",
         link: "https://arxiv.org/abs/2612.11630",
         code: "https://github.com/ZynoTech-Intelligence/certified-qec-decoders",

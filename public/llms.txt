@@ -1,0 +1,18 @@
+# Kazi Mahathir Rahman
+
+> Kazi Mahathir Rahman (also Kazi Mahathir) is an AI researcher and the CTO and co-founder of TalkSign, a company building real-time AI sign language translation. He is based in Dhaka, Bangladesh.
+
+## Research
+- [Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders (2026)](https://arxiv.org/abs/2612.11630): exhaustive enumeration of one- and two-fault sets in surface codes and certified training for neural QEC decoders. Code: https://github.com/ZynoTech-Intelligence/certified-qec-decoders
+- [OSCToM: RL-Guided Adversarial Generation for High-Order Theory of Mind (2026)](https://arxiv.org/abs/2605.20423): nested belief conflicts in LLM theory of mind tasks.
+- [Speak2Sign3D: Spoken English to 3D ASL Animation Pipeline (2025)](https://doi.org/10.48550/arXiv.2507.06530)
+- [TextDiffuser-RL (2025)](https://doi.org/10.48550/arXiv.2505.19291): reinforcement learning with diffusion models for text rendering in images.
+
+## Profiles
+- Website: https://kazimahathir73.github.io/
+- Google Scholar: https://scholar.google.com/citations?user=st8gnwIAAAAJ
+- LinkedIn: https://www.linkedin.com/in/kazi-mahathir-rahman-121032210/
+- GitHub: https://github.com/kazimahathir73
+- ResearchGate: https://www.researchgate.net/profile/Kazi-Rahman-80
+- Crunchbase: https://www.crunchbase.com/person/kazi-mahathir-rahman
+- Wikidata: https://www.wikidata.org/wiki/Q139501040
