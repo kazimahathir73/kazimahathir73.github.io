@@ -47,15 +47,22 @@ export const ventures = [
 
 export const research = [
     {
-        title: "TextDiffuser-RL",
-        subtitle: "Reinforcement Learning Meets Diffusion for Text-Image Generation",
-        summary:
-            "Combines reinforcement learning with diffusion models to achieve dramatically improved text rendering in AI-generated images. Achieves 45.67x faster inference than TextDiffuser-2 while maintaining superior quality.",
-        tags: ["Diffusion Models", "Reinforcement Learning", "Text-Image Generation", "NLP"],
-        doi: "https://doi.org/10.48550/arXiv.2505.19291",
-        link: "https://doi.org/10.48550/arXiv.2505.19291",
-        year: "2025",
-        speedup: "45.67x faster",
+        title: "Certified QEC Decoders",
+        subtitle: "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
+        summary: "Exhaustively enumerates all one- and two-fault sets in a surface code's detector error model and shows that GNN and NVIDIA pre-decoders fail on specific fault pairs at d=5 and d=7. Certified training, adversarial training with exact enumeration as the inner maximisation, removes all pair failures across seeds.",
+        tags: ["Quantum Error Correction", "Graph Neural Networks", "Certified Training", "Quantum Computing"],
+        doi: "https://arxiv.org/abs/2612.11630",
+        link: "https://arxiv.org/abs/2612.11630",
+        year: "2026",
+    },
+    {
+        title: "OSCToM",
+        subtitle: "RL-Guided Adversarial Generation for High-Order Theory of Mind",
+        summary: "Presents OSCToM (Observer-Self Conflict Theory of Mind), an approach for modeling nested belief conflicts in LLM-based ToM tasks. Uses reinforcement learning and surrogate models to generate adversarial datasets, achieving 76% accuracy on FANToM.",
+        tags: ["Theory of Mind", "LLMs", "Reinforcement Learning", "NLP"],
+        doi: "https://arxiv.org/abs/2605.20423v1",
+        link: "https://arxiv.org/abs/2605.20423v1",
+        year: "2026",
     },
     {
         title: "Speak2Sign3D",
@@ -69,22 +76,15 @@ export const research = [
         speedup: null,
     },
     {
-        title: "OSCToM",
-        subtitle: "RL-Guided Adversarial Generation for High-Order Theory of Mind",
-        summary: "Presents OSCToM (Observer-Self Conflict Theory of Mind), an approach for modeling nested belief conflicts in LLM-based ToM tasks. Uses reinforcement learning and surrogate models to generate adversarial datasets, achieving 76% accuracy on FANToM.",
-        tags: ["Theory of Mind", "LLMs", "Reinforcement Learning", "NLP"],
-        doi: "https://arxiv.org/abs/2605.20423v1",
-        link: "https://arxiv.org/abs/2605.20423v1",
-        year: "2026",
-    },
-    {
-        title: "Certified QEC Decoders",
-        subtitle: "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
-        summary: "Exhaustively enumerates all one- and two-fault sets in a surface code's detector error model and shows that GNN and NVIDIA pre-decoders fail on specific fault pairs at d=5 and d=7. Certified training, adversarial training with exact enumeration as the inner maximisation, removes all pair failures across seeds.",
-        tags: ["Quantum Error Correction", "Graph Neural Networks", "Certified Training", "Quantum Computing"],
-        doi: "https://arxiv.org/abs/2612.11630",
-        link: "https://arxiv.org/abs/2612.11630",
-        year: "2026",
+        title: "TextDiffuser-RL",
+        subtitle: "Reinforcement Learning Meets Diffusion for Text-Image Generation",
+        summary:
+            "Combines reinforcement learning with diffusion models to achieve dramatically improved text rendering in AI-generated images. Achieves 45.67x faster inference than TextDiffuser-2 while maintaining superior quality.",
+        tags: ["Diffusion Models", "Reinforcement Learning", "Text-Image Generation", "NLP"],
+        doi: "https://doi.org/10.48550/arXiv.2505.19291",
+        link: "https://doi.org/10.48550/arXiv.2505.19291",
+        year: "2025",
+        speedup: "45.67x faster",
     },
 ];
 
