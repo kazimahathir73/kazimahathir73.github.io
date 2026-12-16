@@ -53,6 +53,7 @@ export const research = [
         tags: ["Quantum Error Correction", "Graph Neural Networks", "Certified Training", "Quantum Computing"],
         doi: "https://arxiv.org/abs/2612.11630",
         link: "https://arxiv.org/abs/2612.11630",
+        code: "https://github.com/ZynoTech-Intelligence/certified-qec-decoders",
         year: "2026",
     },
     {

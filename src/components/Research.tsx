@@ -50,6 +50,17 @@ export default function Research() {
                                             </span>
                                         ))}
                                     </div>
+                                    <div className="flex flex-col xl:flex-row gap-2 w-full xl:w-auto">
+                                    {"code" in paper && paper.code && (
+                                        <a
+                                            href={paper.code}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="btn-comic-action text-sm py-2 px-4 bg-white hover:bg-black hover:text-white transition-colors w-full xl:w-auto text-center"
+                                        >
+                                            CODE
+                                        </a>
+                                    )}
                                     <a 
                                         href={paper.link}
                                         target="_blank"
@@ -58,6 +69,7 @@ export default function Research() {
                                     >
                                         READ PAPER
                                     </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
